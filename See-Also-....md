@@ -1,0 +1,3 @@
+These are websites publishing research into historical military service records:
+
+* [70th Infantry Brigade 1939-1944](http://70brigade.newmp.org.uk/), part of the [North East War Memorials Project](http://newmp.org.uk/).
