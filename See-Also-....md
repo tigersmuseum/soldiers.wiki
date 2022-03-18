@@ -7,3 +7,5 @@ These are websites publishing research into historical military service records:
 * British Red Cross [First World War volunteers](https://vad.redcross.org.uk/).
 
 * [The Napoleon Series](https://www.napoleon-series.org/)
+
+* [Lives of the First World War](https://livesofthefirstworldwar.iwm.org.uk/)
